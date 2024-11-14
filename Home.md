@@ -39,6 +39,7 @@ Below is a description of NW24-SocketHW1-QuizGame.
   - Also submit the source code as a zip file.  
 
 3. Structure
+
 ![구조도](https://github.com/user-attachments/assets/d12ff0e8-727e-4822-b380-3985e3344801?raw=true)
 
 
