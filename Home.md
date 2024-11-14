@@ -29,16 +29,15 @@ Below is a description of NW24-SocketHW1-QuizGame.
 
 3. Protocol Detailed Explanation   
   - **Commands**:  
-    - `QUESTION: <question>`: The server sends a question to the client.  
-    - `Enter Answer: <answer>`: The client sends an answer to the server.  
-    - `Server: CORRECT` or `INCORRECT`: The server sends feedback about the answer to the client.  
-    - `The quiz has ended. SCORE: <score>/<total>`: The server sends the final score to the client.  
+    - `QUESTION: <질문>`: The server sends a question to the client.  
+    - `정답 입력: <답변>`: The client sends an answer to the server.  
+    - `서버: CORRECT` or `INCORRECT`: The server sends feedback about the answer to the client.  
+    - `퀴즈가 종료되었습니다. SCORE: <score>/<total>`: The server sends the final score to the client.  
 
   - **Message Format**:  
     - Include values (question/answer/score) after the command.  
     - Designed in ASCII format to ensure human readability.  
 
 - **Source Code Submission**:  
-  - Use the provided template at the end to submit the source code.  
-  - Also submit the source code as a zip file.  
+  - Use the provided template at the end to submit the source code. 
 
