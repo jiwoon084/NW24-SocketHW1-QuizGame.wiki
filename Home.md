@@ -23,7 +23,7 @@ Below is a description of NW24-SocketHW1-QuizGame.
 - **< Requirement #5: Multithreading (Optional) >**  
   - Implement the server to handle multiple clients simultaneously.  
 
-2. **Protocol Detailed Explanation**:  
+2. Protocol Detailed Explanation   
   - **Commands**:  
     - `QUESTION: <question>`: The server sends a question to the client.  
     - `Enter Answer: <answer>`: The client sends an answer to the server.  
